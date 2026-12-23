@@ -1,33 +1,51 @@
-<div align="center">
+<a href="#apps"><img src="assets/banner.png" width="100%" alt="Kldld: برامج ويندوز للقيمرز وصنّاع المحتوى. Windows apps for gamers and creators"></a>
 
-# هلا 👋 أنا Kldld
+<div dir="rtl">
 
-**أصنع برامج ويندوز خفيفة وسهلة للقيمرز وصنّاع المحتوى 🎮**
+### هلا، أنا Kldld
 
-I build lightweight, easy Windows tools for gamers and content creators.
-
-[![ادعمني · Support me](https://img.shields.io/badge/%D8%A7%D8%AF%D8%B9%D9%85%D9%86%D9%8A%20%C2%B7%20Support%20me-FF6B8B?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://creators.sa/nsun7779)
+أسوي برامج ويندوز بالعربي للي يلعب ويصوّر وينشر. كل برنامج يمسك خطوة: صوتك، وتصوير لعبك، والمونتاج. كلها مجانية.
 
 </div>
 
----
+I make free Windows apps for people who play, record and post. Each one handles a step: your voice, recording your game, and the edit.
 
-## 🛠️ مشاريعي · Projects
+<table id="apps">
+<tr>
+<td width="46%"><a href="https://github.com/Kldld511/NAW"><img src="assets/naw.png" alt="NAW Studio"></a></td>
+<td>
+<h3 dir="rtl"><a href="https://github.com/Kldld511/NAW">NAW Studio</a></h3>
+<p dir="rtl">ميكسر لكل برنامج، ومايك ينظف صوتك من المروحة والكيبورد، و17 تأثير صوت ومؤثرات بأزرار.</p>
+<p>A per-app mixer, a mic that removes fan and keyboard noise, 17 voice effects, and a soundboard.</p>
+<a href="https://github.com/Kldld511/NAW/releases/latest/download/NAW-Setup.exe"><img src="https://img.shields.io/github/v/release/Kldld511/NAW?style=flat-square&label=Download%20%C2%B7%20%D8%AA%D8%AD%D9%85%D9%8A%D9%84&labelColor=1b1833&color=c9982f" alt="Download NAW Studio"></a>
+</td>
+</tr>
+<tr>
+<td width="46%"><a href="https://github.com/Kldld511/laqta"><img src="assets/laqta.png" alt="Laqta"></a></td>
+<td>
+<h3 dir="rtl"><a href="https://github.com/Kldld511/laqta">لقطة · Laqta</a></h3>
+<p dir="rtl">يصوّر شاشتك ويحفظ لك آخر دقايق من لعبك بضغطة، وكل صوت في مسار لحاله.</p>
+<p>A screen recorder that saves the last minutes of your game with one key, with a separate track for each sound.</p>
+<a href="https://github.com/Kldld511/laqta/releases/latest/download/LaqtaSetup.exe"><img src="https://img.shields.io/github/v/release/Kldld511/laqta?style=flat-square&label=Download%20%C2%B7%20%D8%AA%D8%AD%D9%85%D9%8A%D9%84&labelColor=1b1833&color=6b4eff" alt="Download Laqta"></a>
+</td>
+</tr>
+<tr>
+<td width="46%"><a href="https://github.com/Kldld511/ClipCutter"><img src="assets/clipcutter.png" alt="ClipCutter"></a></td>
+<td>
+<h3 dir="rtl"><a href="https://github.com/Kldld511/ClipCutter">ClipCutter</a></h3>
+<p dir="rtl">محرر فيديو خفيف بأدوات مثل بريمير، مع كابشن تلقائي ومقاسات تيك توك ويوتيوب.</p>
+<p>A light video editor with Premiere-style tools, automatic captions, and TikTok and YouTube sizes.</p>
+<a href="https://github.com/Kldld511/ClipCutter/releases/latest/download/ClipCutterSetup.exe"><img src="https://img.shields.io/github/v/release/Kldld511/ClipCutter?style=flat-square&label=Download%20%C2%B7%20%D8%AA%D8%AD%D9%85%D9%8A%D9%84&labelColor=1b1833&color=e0407f" alt="Download ClipCutter"></a>
+</td>
+</tr>
+</table>
 
-| | المشروع · Project | وش يسوي · What it does | تحميل · Download |
-| :-: | --- | --- | :-: |
-| ✂️ | **[ClipCutter](https://github.com/Kldld511/ClipCutter)** | قص ودمج مقاطع الفيديو بسرعة، ورفعها على Streamable بضغطة<br>Trim and merge clips fast, then upload to Streamable in one click | [![ClipCutter](https://img.shields.io/github/v/release/Kldld511/ClipCutter?label=&color=7c4dff)](https://github.com/Kldld511/ClipCutter/releases/latest) |
-| 🎥 | **[لقطة · Laqta](https://github.com/Kldld511/laqta)** | تصوير الشاشة مع إعادة فورية، ومسار صوت منفصل لكل مصدر<br>Screen recorder with instant replay and a separate audio track per source | [![Laqta](https://img.shields.io/github/v/release/Kldld511/laqta?label=&color=ff5c8a)](https://github.com/Kldld511/laqta/releases/latest) |
+<div dir="rtl">
 
-## 💻 أشتغل بـ · Tech
+**واجهتك مشكلة أو عندك فكرة؟** افتح Issue في صفحة البرنامج، وأرد عليك. وإذا فادك شي منها، [تقدر تدعمني من هنا](https://creators.sa/nsun7779).
 
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat&logo=ffmpeg&logoColor=white)
+</div>
 
-## 📬 تواصل · Contact
+**Found a bug or have an idea?** Open an issue on the app's page. If something here helped you, [you can support me](https://creators.sa/nsun7779).
 
-عندك فكرة أو مشكلة؟ افتح Issue في المشروع، وأرد عليك.
-Got an idea or found a bug? Open an issue on the project and I'll get back to you.
+<sub>C# · .NET · WPF · FFmpeg · Windows 10 and 11</sub>
