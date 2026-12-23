@@ -17,7 +17,7 @@ I make free Windows apps for people who play, record and post. Each one handles 
 <h3 dir="rtl"><a href="https://github.com/Kldld511/NAW">NAW Studio</a></h3>
 <p dir="rtl">ميكسر لكل برنامج، ومايك ينظف صوتك من المروحة والكيبورد، و17 تأثير صوت ومؤثرات بأزرار.</p>
 <p>A per-app mixer, a mic that removes fan and keyboard noise, 17 voice effects, and a soundboard.</p>
-<a href="https://github.com/Kldld511/NAW/releases/latest/download/NAW-Setup.exe"><img src="https://img.shields.io/github/v/release/Kldld511/NAW?style=flat-square&label=Download%20%C2%B7%20%D8%AA%D8%AD%D9%85%D9%8A%D9%84&labelColor=1b1833&color=c9982f" alt="Download NAW Studio"></a>
+<a href="https://github.com/Kldld511/NAW/releases/latest/download/NAW-Setup.exe"><img src="https://img.shields.io/github/v/release/Kldld511/NAW?style=for-the-badge&label=Download&labelColor=1b1833&color=c9982f" alt="Download NAW Studio"></a>
 </td>
 </tr>
 <tr>
@@ -26,7 +26,7 @@ I make free Windows apps for people who play, record and post. Each one handles 
 <h3 dir="rtl"><a href="https://github.com/Kldld511/laqta">لقطة · Laqta</a></h3>
 <p dir="rtl">يصوّر شاشتك ويحفظ لك آخر دقايق من لعبك بضغطة، وكل صوت في مسار لحاله.</p>
 <p>A screen recorder that saves the last minutes of your game with one key, with a separate track for each sound.</p>
-<a href="https://github.com/Kldld511/laqta/releases/latest/download/LaqtaSetup.exe"><img src="https://img.shields.io/github/v/release/Kldld511/laqta?style=flat-square&label=Download%20%C2%B7%20%D8%AA%D8%AD%D9%85%D9%8A%D9%84&labelColor=1b1833&color=6b4eff" alt="Download Laqta"></a>
+<a href="https://github.com/Kldld511/laqta/releases/latest/download/LaqtaSetup.exe"><img src="https://img.shields.io/github/v/release/Kldld511/laqta?style=for-the-badge&label=Download&labelColor=1b1833&color=6b4eff" alt="Download Laqta"></a>
 </td>
 </tr>
 <tr>
@@ -35,7 +35,7 @@ I make free Windows apps for people who play, record and post. Each one handles 
 <h3 dir="rtl"><a href="https://github.com/Kldld511/ClipCutter">ClipCutter</a></h3>
 <p dir="rtl">محرر فيديو خفيف بأدوات مثل بريمير، مع كابشن تلقائي ومقاسات تيك توك ويوتيوب.</p>
 <p>A light video editor with Premiere-style tools, automatic captions, and TikTok and YouTube sizes.</p>
-<a href="https://github.com/Kldld511/ClipCutter/releases/latest/download/ClipCutterSetup.exe"><img src="https://img.shields.io/github/v/release/Kldld511/ClipCutter?style=flat-square&label=Download%20%C2%B7%20%D8%AA%D8%AD%D9%85%D9%8A%D9%84&labelColor=1b1833&color=e0407f" alt="Download ClipCutter"></a>
+<a href="https://github.com/Kldld511/ClipCutter/releases/latest/download/ClipCutterSetup.exe"><img src="https://img.shields.io/github/v/release/Kldld511/ClipCutter?style=for-the-badge&label=Download&labelColor=1b1833&color=e0407f" alt="Download ClipCutter"></a>
 </td>
 </tr>
 </table>
