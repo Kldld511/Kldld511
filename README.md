@@ -4,11 +4,11 @@
 
 ### هلا، أنا Kldld
 
-أسوي برامج ويندوز بالعربي للي يلعب ويصوّر وينشر. كل برنامج يمسك خطوة: صوتك، وتصوير لعبك، والمونتاج. كلها مجانية.
+أسوي برامج ويندوز بالعربي للي يلعب ويصوّر وينشر. كل برنامج يمسك خطوة: صوتك، وتصوير لعبك، والمونتاج. كلها مجانية، وتنبهك لما ينزل لها تحديث.
 
 </div>
 
-I make free Windows apps for people who play, record and post. Each one handles a step: your voice, recording your game, and the edit.
+I make free Windows apps for people who play, record and post. Each one handles a step: your voice, recording your game, and the edit. They tell you when an update is out.
 
 <table id="apps">
 <tr>
